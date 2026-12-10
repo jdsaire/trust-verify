@@ -222,7 +222,7 @@ describe('simulated / real segregation', () => {
   it('carries a standing non-affiliation notice', () => {
     render(<App />);
     expect(
-      screen.getByText(/Not affiliated with, endorsed by, or connected to Yape or BCP/),
+      screen.getByText(/Not affiliated with, endorsed by, or connected to any payment provider/),
     ).toBeInTheDocument();
   });
 });

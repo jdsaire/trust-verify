@@ -27,7 +27,7 @@ import { VerificationSessionService } from '../src/services/VerificationSessionS
 import { installFetchMock } from './helpers.ts';
 
 const EN_HEADING = 'Check a payment receipt';
-const ES_HEADING = 'Verifica un comprobante de pago';
+const ES_HEADING = 'Verifique un comprobante de pago';
 
 describe('D-S5-1 — language toggle', () => {
   beforeEach(() => {

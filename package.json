@@ -1,9 +1,9 @@
 {
-  "name": "yape-trust-verify",
+  "name": "trust-verify",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Brief 04 — payment-confirmation trust & verification express app. Front-end only.",
+  "description": "Brief 02: Payment-confirmation trust and verification front-end demo built against fabricated fixtures.",
   "scripts": {
     "dev": "vite",
     "build": "npm run clean && tsc --noEmit && vite build",

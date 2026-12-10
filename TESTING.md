@@ -1,9 +1,8 @@
-# Testing protocol — payment-confirmation trust & verification
+# Testing protocol: payment-confirmation trust & verification
 
 The six scenarios below are the protocol this build is required to pass. They are not invented
-here: each is seeded from the confirmed evidence in the Brief 04 selection dossier
-(`docs/v2/banking-selection-dossier.md`, §7 → task 4.2), and each is a scenario rather than a
-design.
+here: each is seeded from the confirmed evidence in the Brief 02 selection dossier, and each is a
+scenario rather than a design.
 
 Run them with:
 
@@ -13,16 +12,16 @@ npm test          # vitest run
 npm run typecheck # tsc --noEmit
 ```
 
-They also run automatically on every push and pull request that touches this directory
-(`.github/workflows/yape-trust-verify-ci.yml`).
+They also run automatically on every push and pull request targeting `main`
+(`.github/workflows/ci.yml`).
 
 ---
 
 ## Result
 
-**45 of 45 assertions pass. No scenario is waived.**
+**52 of 52 assertions pass across 8 test files. No scenario is waived.**
 
-Recorded 15 Jul 2026 · Node 24.18.0 · Vitest 3.2.7 · TypeScript 5.9.3.
+Recorded 10 Dec 2026 · Node 24 · Vitest 3.2.7 · TypeScript 5.7.2.
 
 | # | Scenario | Source | Result |
 |---|---|---|---|
@@ -34,6 +33,8 @@ Recorded 15 Jul 2026 · Node 24.18.0 · Vitest 3.2.7 · TypeScript 5.9.3.
 | 6 | Privacy defaults | dossier §7, A.5 | **PASS** (4 assertions) |
 | — | Patterns, REST surface, provenance segregation | success criteria 2–3 | **PASS** (19 assertions) |
 | — | Core-flow smoke | roadmap 4.1 | **PASS** (1 assertion) |
+| — | EN/ES language toggle and persistence (`jds-lang`) | D-S5-1 | **PASS** (4 assertions) |
+| — | Spanish surface coverage and document chrome | D-S5-2 | **PASS** (3 assertions) |
 
 ---
 
