@@ -36,7 +36,7 @@ describe('D-S5-2 — no English left with ES selected', () => {
   it('renders the mast header in Spanish', async () => {
     await selectSpanish();
 
-    expect(screen.getByText('Brief 04 · Estudio de caso')).toBeInTheDocument();
+    expect(screen.getByText('Brief 02 · Estudio de caso')).toBeInTheDocument();
     expect(screen.getByRole('heading', { level: 1, name: '¿Este pago es real?' })).toBeInTheDocument();
     expect(
       screen.getByText(
@@ -44,7 +44,7 @@ describe('D-S5-2 — no English left with ES selected', () => {
       ),
     ).toBeInTheDocument();
 
-    expect(screen.queryByText('Brief 04 · Case study')).not.toBeInTheDocument();
+    expect(screen.queryByText('Brief 02 · Case study')).not.toBeInTheDocument();
     expect(screen.queryByText('Is this payment real?')).not.toBeInTheDocument();
     expect(
       screen.queryByText(
@@ -78,12 +78,12 @@ describe('D-S5-2 — no English left with ES selected', () => {
   it('sets a Spanish document title and lang attribute', async () => {
     const user = await selectSpanish();
 
-    expect(document.title).toBe('¿Este pago es real? — Brief 04, estudio de caso');
+    expect(document.title).toBe('Demo Trust & Verify | JD·SAIRE AI LAB');
     expect(document.documentElement.lang).toBe('es');
 
     await user.click(screen.getByRole('button', { name: 'EN' }));
 
-    expect(document.title).toBe('Is this payment real? — Brief 04 case study');
+    expect(document.title).toBe('Trust & Verify Demo | JD·SAIRE AI LAB');
     expect(document.documentElement.lang).toBe('en');
   });
 });

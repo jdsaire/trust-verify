@@ -1,11 +1,10 @@
-# Sub-app build tooling — scoped to work/yape-trust-verify/ only.
-# The site root deploys the repository as-is, so build inputs must never be uploaded.
+# Build tooling and local caches
 node_modules/
 .vite/
 coverage/
+.DS_Store
 
-# Build output. Unlike the designops embedding above, this standalone repo has a real CI build
-# (.github/workflows/pages.yml) that builds and deploys fresh on every push — the output never
-# needs to be committed.
-assets/
+# Compiled Vite output (built fresh by .github/workflows/pages.yml)
+/index.html
+/assets/
 404.html

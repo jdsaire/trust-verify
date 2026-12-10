@@ -211,8 +211,8 @@ export class VerificationSessionService {
           done: true,
         },
         {
-          label: 'Both certificates validated',
-          detail: 'Mutual authentication — each side proves identity to the other.',
+          label: 'Both certificates verified',
+          detail: 'Mutual authentication: each side proves identity to the other.',
           done: true,
         },
         {

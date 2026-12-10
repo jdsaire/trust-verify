@@ -11,7 +11,7 @@ import { useLang } from '../i18n/LangContext.tsx';
 export function Disclaimer() {
   const { t } = useLang();
   return (
-    <footer className="disclaimer">
+    <aside className="disclaimer" aria-label="Non-affiliation notice">
       <p className="disclaimer__strong">{t('d_strong')}</p>
       <p>{t('d_p1')}</p>
       <p>
@@ -19,6 +19,6 @@ export function Disclaimer() {
         <strong>{t('d_p2_strong')}</strong>
         {t('d_p2_post')}
       </p>
-    </footer>
+    </aside>
   );
 }

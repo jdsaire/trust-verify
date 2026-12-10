@@ -75,6 +75,24 @@ export function App() {
         </main>
 
         <Disclaimer />
+
+        <footer className="lab-colophon" aria-label="Lab attribution">
+          <span>JD·SAIRE AI LAB</span>
+          <span aria-hidden="true">·</span>
+          <span className="lab-colophon__version">v1.0.0</span>
+          <span aria-hidden="true">·</span>
+          <a
+            href="https://jdsaire.com/work/trust-verify-brief/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Architecture Brief
+          </a>
+          <span aria-hidden="true">·</span>
+          <a href="https://jdsaire.com" target="_blank" rel="noopener noreferrer">
+            jdsaire.com
+          </a>
+        </footer>
       </div>
 
       {busy && (flow.phase === 'handshake' || flow.phase === 'requesting') && (
