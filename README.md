@@ -1,7 +1,7 @@
 # Trust & Verify: Payment-Confirmation Verification Demo
 
-[![Release](https://img.shields.io/badge/release-v1.0.0-742c8a.svg)](https://github.com/jdsaire/trust-verify/releases/tag/v1.0.0)
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+[![Release](https://img.shields.io/badge/release-v1.0.1-742c8a.svg)](CHANGELOG.md)
+[![License: All Rights Reserved](https://img.shields.io/badge/License-All%20Rights%20Reserved-333333.svg)](LICENSE)
 [![CI](https://github.com/jdsaire/trust-verify/actions/workflows/ci.yml/badge.svg)](https://github.com/jdsaire/trust-verify/actions/workflows/ci.yml)
 
 **Live Demo:** https://jdsaire.github.io/trust-verify/  
@@ -126,7 +126,7 @@ trust-verify/
 │   └── styles/               # Application stylesheet and lab-colophon styles
 ├── tests/                    # 8 Vitest test files (52 assertions)
 ├── CHANGELOG.md              # SemVer release ledger
-├── LICENSE                   # Apache License 2.0
+├── LICENSE                   # All Rights Reserved (evaluation-only notice)
 ├── TESTING.md                # Verification protocol and scenario matrix
 ├── package.json              # Scripts and dependencies (v1.0.0)
 ├── tsconfig.json             # TypeScript strict configuration
@@ -146,4 +146,4 @@ trust-verify/
 
 - **Scope & Origin:** Independent case study (`Brief 02`) extracted into a standalone repository with bilingual `EN`/`ES` support and one-way hash routing.
 - **Known Limits:** All ledger lookups and transport-security handshakes run against static JSON files; there is no live backend database, real cryptographic key exchange, or persistent audit storage.
-- **License:** Licensed under the [Apache License, Version 2.0](LICENSE). Copyright 2026 Juan Diego Saire.
+- **License:** [All Rights Reserved](LICENSE) (`© 2026 Juan Diego Saire`). Source code, documentation, verification flows, and design assets may be cloned and executed locally solely for portfolio review and technical evaluation; third-party npm dependencies remain under their respective open-source licenses.
